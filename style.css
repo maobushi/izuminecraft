@@ -92,3 +92,11 @@ footer .row{align-items:start;flex-direction:column;gap:22px}
 footer .logo{font-size:22px}
 .old{font-size:12px}
 }
+#analytics-choice{background:#e9efe3;border-top:1px solid var(--line)}
+#analytics-choice .wrap{display:flex;align-items:center;gap:22px;justify-content:space-between;padding:16px 0}
+#analytics-choice p{font-size:13px;line-height:1.7;max-width:54em}
+#analytics-choice .choices{display:flex;gap:10px}
+.choices button{font-size:14px;border:1px solid var(--ink);padding:9px 16px;border-radius:4px;white-space:nowrap;background:transparent}
+.choices button:hover{background:var(--ink);color:white}
+#analytics-settings{padding:0;border:0;background:transparent;font-size:13px;text-decoration:underline;text-underline-offset:4px;margin-top:16px}
+@media(max-width:850px){#analytics-choice .wrap{flex-direction:column;align-items:start;gap:10px}}

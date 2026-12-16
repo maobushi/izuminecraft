@@ -12,8 +12,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#123a30">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
-<script defer src="map.js"></script>
+<link rel="stylesheet" href="style.css?v=2">
+<script defer src="map.js?v=2"></script>
+<script defer src="analytics.js"></script>
 </head>
 <body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -24,6 +25,12 @@
 <a class="logo" href="#top"><img src="mark.svg" width="35" height="39" alt="">izuminecraft</a>
 <nav aria-label="メイン"><a href="#map">校内マップ</a><a href="#guide">遊び方</a><a class="repo" href="https://github.com/maobushi/izuminecraft">GitHub <svg aria-hidden="true"><use href="#ext"/></svg></a></nav>
 </div></header>
+<aside id="analytics-choice" aria-label="アクセス解析の設定" hidden>
+<div class="wrap">
+<p>サイト改善のため、許可いただいた場合に限り Google アナリティクスの Cookie を使用し、閲覧やダウンロードのクリック、校内マップの選択を Google に送信します。設定はページ下部で変更できます。<a href="https://policies.google.com/technologies/partner-sites?hl=ja">データの取り扱い</a></p>
+<div class="choices"><button type="button" data-choice="no">許可しない</button><button type="button" data-choice="yes">許可する</button></div>
+</div>
+</aside>
 <main>
 <section class="hero">
 <img src="courtyard.png" class="photo" fetchpriority="high" width="1600" height="1000" alt="レンガの通路から見渡す、白い校舎に囲まれた中庭">
@@ -32,7 +39,7 @@
 <h1>金沢泉丘高校を、<br>マイクラで歩く<span>。</span></h1>
 <p>石川県立金沢泉丘高等学校の校舎と周辺施設を<br class="wide">ブロックで再現した、自由に歩けるワールドです。</p>
 <div class="actions">
-<a class="cta" href="https://github.com/maobushi/izuminecraft/archive/369171f37725ea381bdeaa2cc36c9e028a7111be.zip"><svg aria-hidden="true"><use href="#download"/></svg>ワールドをダウンロード</a>
+<a class="cta" data-ga-event="world_download_26_4" href="https://github.com/maobushi/izuminecraft/archive/a0bc07c743dd6535c9d1dceb374c655c5fc1fc81.zip"><svg aria-hidden="true"><use href="#download"/></svg>ワールドをダウンロード</a>
 <span>β1.0 &nbsp; / &nbsp; ZIP &nbsp; 5.5 MB</span></div>
 </div><div class="caption">IZUMIGAOKA &nbsp; / &nbsp; 中庭</div>
 </section>
@@ -57,7 +64,7 @@
 <h2>遊び方</h2>
 <p>パソコン用の Minecraft Java Edition 26.4 をご用意ください。統合版には対応していません。</p>
 <ol>
-<li><h3>ZIPを展開する</h3><p><a href="https://github.com/maobushi/izuminecraft/archive/369171f37725ea381bdeaa2cc36c9e028a7111be.zip">26.4版のワールドをダウンロード</a>して展開します。すぐ中に <code>level.dat</code> があるフォルダを探してください。</p></li>
+<li><h3>ZIPを展開する</h3><p><a data-ga-event="world_download_26_4" href="https://github.com/maobushi/izuminecraft/archive/a0bc07c743dd6535c9d1dceb374c655c5fc1fc81.zip">26.4版のワールドをダウンロード</a>して展開します。すぐ中に <code>level.dat</code> があるフォルダを探してください。</p></li>
 <li><h3>保存先にコピーする</h3>
 <p>そのフォルダごと <code>saves</code> に入れます。同名のフォルダがある場合は、コピーする側の名前を変えてください。</p>
 <details><summary>OS別の標準の保存先</summary>
@@ -66,10 +73,11 @@
 <dt>Linux</dt><dd>~/.minecraft/saves</dd></dl></details></li>
 <li><h3>ワールドを開く</h3><p>Java版26.4を起動して「シングルプレイ」から <strong>Izumigaoka in Minecraft β1.0</strong> を選びます。</p></li>
 </ol>
-<a class="old" href="https://github.com/maobushi/izuminecraft/archive/83a30b19495a4ba37435ba9b7dae960f51f69f33.zip"><svg aria-hidden="true"><use href="#download"/></svg>旧バージョン（Java版 1.18.2）をダウンロード</a>
+<a class="old" data-ga-event="world_download_1_18_2" href="https://github.com/maobushi/izuminecraft/archive/83a30b19495a4ba37435ba9b7dae960f51f69f33.zip"><svg aria-hidden="true"><use href="#download"/></svg>旧バージョン（Java版 1.18.2）をダウンロード</a>
 </div>
 </section>
 </main>
 <footer><div class="wrap"><div class="row"><a class="logo" href="#top"><img src="mark.svg" width="31" height="35" alt="">izuminecraft</a><div>制作 <a href="https://github.com/maobushi">maobushi</a>　 / 　<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.ja">CC BY-NC 4.0</a></div></div>
-<p>本プロジェクトは有志による非公式の作品です。学校、Mojang、Microsoft の公式サイトではありません。</p></div></footer>
+<p>本プロジェクトは有志による非公式の作品です。学校、Mojang、Microsoft の公式サイトではありません。</p>
+<button type="button" id="analytics-settings" aria-controls="analytics-choice" hidden>アクセス解析の設定</button></div></footer>
 </body></html>
