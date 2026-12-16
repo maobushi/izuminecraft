@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>izuminecraft ｜ マイクラで歩く、金沢泉丘高校</title>
+<meta name="description" content="石川県立金沢泉丘高等学校の校舎と周辺施設をマインクラフトで再現。校内マップと、Java版26.4用ワールドのダウンロード・導入方法を紹介します。">
+<meta property="og:title" content="izuminecraft ｜ マイクラで歩く、金沢泉丘高校">
+<meta property="og:description" content="中庭から校舎へ。Minecraft Java版で金沢泉丘高校を歩いてみよう。">
+<meta property="og:image" content="https://maobushi.github.io/izuminecraft/courtyard.png">
+<meta property="og:url" content="https://maobushi.github.io/izuminecraft/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#123a30">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="map.js"></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="ext" viewBox="0 0 24 24"><path d="M5 19 19 5M7 5h12v12"/></symbol>
+</svg>
+<header><div class="wrap row">
+<a class="logo" href="#top"><img src="mark.svg" width="35" height="39" alt="">izuminecraft</a>
+<nav aria-label="メイン"><a href="#map">校内マップ</a><a href="#guide">遊び方</a><a class="repo" href="https://github.com/maobushi/izuminecraft">GitHub <svg aria-hidden="true"><use href="#ext"/></svg></a></nav>
+</div></header>
+<main>
+<section class="hero">
+<img src="courtyard.png" class="photo" fetchpriority="high" width="1600" height="1000" alt="レンガの通路から見渡す、白い校舎に囲まれた中庭">
+<div class="wrap">
+<div class="tag">MINECRAFT JAVA EDITION &nbsp; / &nbsp; 26.4</div>
+<h1>金沢泉丘高校を、<br>マイクラで歩く<span>。</span></h1>
+<p>石川県立金沢泉丘高等学校の校舎と周辺施設を<br class="wide">ブロックで再現した、自由に歩けるワールドです。</p>
+<div class="actions">
+<a class="cta" href="https://github.com/maobushi/izuminecraft/archive/369171f37725ea381bdeaa2cc36c9e028a7111be.zip"><svg aria-hidden="true"><use href="#download"/></svg>ワールドをダウンロード</a>
+<span>β1.0 &nbsp; / &nbsp; ZIP &nbsp; 5.5 MB</span></div>
+</div><div class="caption">IZUMIGAOKA &nbsp; / &nbsp; 中庭</div>
+</section>
+<section class="wrap campus" id="map">
+<div class="intro">
+<div class="tag">CAMPUS MAP</div>
+<h2>校内マップ</h2>
+<p>赤い屋根に囲まれた中庭や、校舎の北に並ぶプールとテニスコート。ワールドの地形から作った地図で、行きたい場所の座標を探せます。</p>
+<p class="muted">地図の番号か場所の名前を選んでください。<br>グラウンドなど、一部のエリアは制作途中です。</p>
+<div id="places" aria-label="場所を選ぶ"></div>
+</div>
+<figure>
+<div id="terrain"><img src="campus.png" alt="北を上にした校内地図。西側に校舎と中庭、東側にグラウンドが広がる。" width="460" height="330">
+<span class="north" aria-label="上が北">N</span>
+</div>
+<figcaption aria-live="polite"><b id="label">中庭</b><span id="coords">X 27　Z 75</span></figcaption>
+</figure>
+</section>
+<section id="guide">
+<div class="wrap">
+<div class="tag">GET STARTED</div>
+<h2>遊び方</h2>
+<p>パソコン用の Minecraft Java Edition 26.4 をご用意ください。統合版には対応していません。</p>
+<ol>
+<li><h3>ZIPを展開する</h3><p><a href="https://github.com/maobushi/izuminecraft/archive/369171f37725ea381bdeaa2cc36c9e028a7111be.zip">26.4版のワールドをダウンロード</a>して展開します。すぐ中に <code>level.dat</code> があるフォルダを探してください。</p></li>
+<li><h3>保存先にコピーする</h3>
+<p>そのフォルダごと <code>saves</code> に入れます。同名のフォルダがある場合は、コピーする側の名前を変えてください。</p>
+<details><summary>OS別の標準の保存先</summary>
+<dl><dt>Windows</dt><dd>%APPDATA%\.minecraft\saves</dd>
+<dt>macOS</dt><dd>~/Library/Application Support/minecraft/saves</dd>
+<dt>Linux</dt><dd>~/.minecraft/saves</dd></dl></details></li>
+<li><h3>ワールドを開く</h3><p>Java版26.4を起動して「シングルプレイ」から <strong>Izumigaoka in Minecraft β1.0</strong> を選びます。</p></li>
+</ol>
+<a class="old" href="https://github.com/maobushi/izuminecraft/archive/83a30b19495a4ba37435ba9b7dae960f51f69f33.zip"><svg aria-hidden="true"><use href="#download"/></svg>旧バージョン（Java版 1.18.2）をダウンロード</a>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><div class="row"><a class="logo" href="#top"><img src="mark.svg" width="31" height="35" alt="">izuminecraft</a><div>制作 <a href="https://github.com/maobushi">maobushi</a>　 / 　<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.ja">CC BY-NC 4.0</a></div></div>
+<p>本プロジェクトは有志による非公式の作品です。学校、Mojang、Microsoft の公式サイトではありません。</p></div></footer>
+</body></html>
